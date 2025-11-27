@@ -1,0 +1,16 @@
+# Dependencias (Nunca subir esto)
+node_modules/
+*/node_modules/
+
+# Variables de entorno y secretos (Seguridad CRÍTICA)
+.env
+*/.env
+.DS_Store
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+
+# Build de producción
+dist/
+build/
